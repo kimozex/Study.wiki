@@ -54,33 +54,16 @@ int main(void)
 ### 비트 이동 연산자
 C++ 에서는 <<,>>를 통하여 원하는 만큼 비트를 이동 시킬수 있다.
 
+즉 -128 ~ 127까지의 256개의 정수를 표현할 수 있다.
+
+<< , >> 규칙
+(1) <<N : 비트 상태를 N만큼 왼쪽으로 이동 시킨다. 가장 왼쪽의 넘치는 N개의 비트들은 버리고, 오른쪽에 새로 생기는 N개의 비트들은 모두 0개로 채운다.
+
+(2) >> N :비트 상태를 N만큼 오른쪽으로 이동 시킨다. 가장 오른쪽의 넘치는 N개의 비트들을 버리고 왼쪽에 새로 생기는 N개의 비트들을 부호 비트가 존재할 경우 부호 비트를 채우고, 부호 비트가 존재하지 않을 경우 0으로 채운다.
+부호가 없는 unsigned char 경우 무조건 0으로 채워진다. 
+
 ```
+unsigned long  max=18446744073709551615UL;
 
-int main(void)
-{
- char c;
- std::cout<<"==========shift 연산전==========="<<std::endl;
- c=0x02;
- std::cout<<(int)c<<std::endl;
- std::cout<<"==========shift 연산후==========="<<std::endl;
- c=c>>1;
- std::cout<<(int)c<<std::endl;
-
- c=0x82;
- c=c>>1;
- std::cout<<(int)c<<std::endl;
-
- std::cout<<"==========shift 연산전==========="<<std::endl;
-
- unsigned char uc;
- uc=0x02;
- uc=uc>>1;
- std::cout<<(int)uc<<std::endl;
- std::cout<<"==========shift 연산후==========="<<std::endl;
-
- uc=0x82;
- uc>>1;
- std::cout<<(int)uc<<std::endl;
-}
+std::cout<< max <<std::endl;
 ```
-
