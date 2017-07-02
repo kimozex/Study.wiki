@@ -31,6 +31,7 @@
 4비트로 표현되는 2진수는 0000에서 시작하여 1111로 진행한뒤에 다시 0000으로 돌아가게 된다.
 -1은 1111로 대응시킨다. -1은  0001 ->1의 보수 1110 이고 2의 보수로 하면 1111이 된다.
 
+최대값과 최소값
 ```
 int main(void)
 {
@@ -48,6 +49,38 @@ int main(void)
 	std::cout<<ui<<std::endl;
 }
 ```
+최대값과 최소값은 비트 반전만 하면 되므로 비트 반전 연산자(~)를 이용하여 구할 수 있다.
 
- 
+### 비트 이동 연산자
+C++ 에서는 <<,>>를 통하여 원하는 만큼 비트를 이동 시킬수 있다.
+
+```
+
+int main(void)
+{
+ char c;
+ std::cout<<"==========shift 연산전==========="<<std::endl;
+ c=0x02;
+ std::cout<<(int)c<<std::endl;
+ std::cout<<"==========shift 연산후==========="<<std::endl;
+ c=c>>1;
+ std::cout<<(int)c<<std::endl;
+
+ c=0x82;
+ c=c>>1;
+ std::cout<<(int)c<<std::endl;
+
+ std::cout<<"==========shift 연산전==========="<<std::endl;
+
+ unsigned char uc;
+ uc=0x02;
+ uc=uc>>1;
+ std::cout<<(int)uc<<std::endl;
+ std::cout<<"==========shift 연산후==========="<<std::endl;
+
+ uc=0x82;
+ uc>>1;
+ std::cout<<(int)uc<<std::endl;
+}
+```
 
