@@ -31,7 +31,23 @@
 4비트로 표현되는 2진수는 0000에서 시작하여 1111로 진행한뒤에 다시 0000으로 돌아가게 된다.
 -1은 1111로 대응시킨다. -1은  0001 ->1의 보수 1110 이고 2의 보수로 하면 1111이 된다.
 
- 
+```
+int main(void)
+{
+	int i=1;
+	i=(i<<31);
+	std::cout<< i<<std::endl;
+
+	i=~i;
+	std::cout<<i<<std::endl;
+
+	unsigned ui=0;
+	std::cout<<ui<<std::endl;
+
+	ui=-1;
+	std::cout<<ui<<std::endl;
+}
+```
 
  
 
