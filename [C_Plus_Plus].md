@@ -62,3 +62,27 @@ int main()
 - 변수가 되기 위해 필요한 조건은 메모리를 확보할 명확한 크기를 가져야합니다.
 - sizeof 연산자로 변수가 차지하는 메모리 크기를 바이트 단위로 언어낼 수 있습니다.
 - 포인터의 메모리 주소는 32비트 컴퓨터에서는 4바이트 64비트 컴퓨터에서는 8바이트로 출력됩니다.
+
+## 상수의 종류
+
+변수는 중간에 필요하면 언제든지 새로운 값으로 변경할 수 있습니다. 그러나 
+상수는 그 값이 변하지 않는 불변량으로, 변수의 반대말로서 생성과 동시에 초기값이 필히
+전달되어야 그 이후에는 새로운 값으로 변경이 불가능합니다.
+
+문자상수(Literal Constants)
+```
+#include<iostream>
+
+using namespace std;
+
+int main(int argc, char * argv)
+{
+	cout << "This is Literal Constants."<<endl;
+	cout << 3.14 <<endl;
+	system("PAUSE");
+
+	return 0;
+}
+```
+문자 상수는 문자열로 상수를 표현하는 방식입니다. 예를들어 큰따옴표(Double quotes)에 있는 내용
+ "This is Literal Constants." 혹은 숫자  
