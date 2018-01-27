@@ -1,5 +1,10 @@
 ## 2018 01 27
 C# 추상 클래스
+
 [추상 클래스(abstract class) VS 인터페이스 (interface)](http://egloos.zum.com/metashower/v/9811597)
 
+[추상 클래스 vs 인터페이스 vs  가상클래스](http://hongjinhyeon.tistory.com/93)
+
 [서버 개발자가 장애를 만났을때](https://brunch.co.kr/@toughrogrammer/20)
+
+[개발자 발음 주의 단어 모음](https://docs.google.com/spreadsheets/d/17pLAxtVJBY3SMxPPe1AIfWh0kEu2zAgB4H5w_-LezUM/edit#gid=0)
