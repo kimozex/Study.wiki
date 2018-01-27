@@ -109,5 +109,6 @@ int main(int argc,char* argv[])
 
 
 ## Study Link
+[define과 const 차이점](http://mafa.tistory.com/entry/define)
 
 ## Study Book
