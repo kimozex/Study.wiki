@@ -85,7 +85,11 @@ int main(int argc, char * argv)
 }
 ```
 문자 상수는 문자열로 상수를 표현하는 방식입니다. 예를들어 큰따옴표(Double quotes)에 있는 내용
- "This is Literal Constants." 혹은 숫자  3.14 는 문자 상수이며
+ "This is Literal Constants." 혹은 숫자  3.14 는 문자 상수(Literal constants)입니다.
+위와 같이 코드를 작성했을 경우 코드 변경시 수만 줄의 소스 코드를 모두 찾아서 수정해야 하므로
+버전관리가 힘들어집니다.
+
+
 
 ## Study Link
 
