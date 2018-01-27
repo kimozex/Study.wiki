@@ -69,7 +69,7 @@ int main()
 상수는 그 값이 변하지 않는 불변량으로, 변수의 반대말로서 생성과 동시에 초기값이 필히
 전달되어야 그 이후에는 새로운 값으로 변경이 불가능합니다.
 
-문자상수(Literal Constants)
+### 문자상수(Literal Constants)
 ```
 #include<iostream>
 
@@ -89,6 +89,23 @@ int main(int argc, char * argv)
 위와 같이 코드를 작성했을 경우 코드 변경시 수만 줄의 소스 코드를 모두 찾아서 수정해야 하므로
 버전관리가 힘들어집니다.
 
+### 기호 상수 (Symbolic Constants)
+기호상수는 상수를 특정한 기호(Symbol)로 표현하는 방식입니다. 특정한 기호(Symbol)는 #define구문
+(macro 구문)을 활용하는 방법과 const 구문을 롸용하는 방법이 존재합니다. 
+``` 
+#include<iostream>
+
+#define OUTPUT_STRING "This is Literal Constants.\n"
+#define OUTPUT_INT 3.14
+
+int main(int argc,char* argv[])
+{
+    std::cout<<OUTPUT_STRING;    
+    std::cout<<OUTPUT_INT<<std::endl;
+    system("PAUSE");
+    return 0;
+}
+```
 
 
 ## Study Link
