@@ -8,3 +8,6 @@ C# 추상 클래스
 [서버 개발자가 장애를 만났을때](https://brunch.co.kr/@toughrogrammer/20)
 
 [개발자 발음 주의 단어 모음](https://docs.google.com/spreadsheets/d/17pLAxtVJBY3SMxPPe1AIfWh0kEu2zAgB4H5w_-LezUM/edit#gid=0)
+
+## 2018 01 28
+[C# 인터페이스](http://truepia.tistory.com/177)
