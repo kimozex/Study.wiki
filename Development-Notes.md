@@ -13,3 +13,11 @@ C# 추상 클래스
 [C# 인터페이스](http://truepia.tistory.com/177)
 
 [C#](http://kjcoder.tistory.com/category/C%23.NET/C%23)
+
+
+## 2018 01 29
+
+응집도 vs 결합도
+객체 지향의 특징
+개체지향 5원칙
+
