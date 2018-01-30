@@ -33,4 +33,4 @@ C# 추상 클래스
 
 [STA Thread](http://www.yunsobi.com/blog/category/.NET%20%26%20WPF)
 
-https://www.youtube.com/user/kudvenkat/videos
+[CShap Youtube](https://www.youtube.com/user/kudvenkat/videos)
