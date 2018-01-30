@@ -18,9 +18,9 @@ C# 추상 클래스
 ## 2018 01 29
 
 ### 응집도 vs 결합도
-
+[high cohesion and loose coupling](http://www.leafcats.com/68)
 ### 객체 지향의 특징
-
+[객체지향 프로그래밍의 개념과 특징, 그리고 설계원칙](http://tenlie10.tistory.com/1)
 ### 객체지향 5원칙
 
 ## 2018 01 30
@@ -30,6 +30,7 @@ C# 추상 클래스
 ### AD(Active Directory) 
 
 [포인터](http://blog.daum.net/unininu/7165291)
+
 [STA Thread](http://www.yunsobi.com/blog/category/.NET%20%26%20WPF)
 
 https://www.youtube.com/user/kudvenkat/videos
