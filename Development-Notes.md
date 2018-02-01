@@ -34,3 +34,12 @@ C# 추상 클래스
 [STA Thread](http://www.yunsobi.com/blog/category/.NET%20%26%20WPF)
 
 [CShap Youtube](https://www.youtube.com/user/kudvenkat/videos)
+
+
+## 2018 02 02
+[C언어 컴파일 순서](http://downman.tistory.com/14?category=655626)
+
+[C언어 파일처리](http://downman.tistory.com/7)
+
+[C++](https://www.youtube.com/watch?v=SZQ6-pf-5Us)
+ 
