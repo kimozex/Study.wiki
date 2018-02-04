@@ -44,4 +44,6 @@ C# 추상 클래스
 [C++](https://www.youtube.com/watch?v=SZQ6-pf-5Us)
 
 [C# 단축키](http://jjongka.tistory.com/196)
- 
+
+## 2018 02 04 
+[server](https://blog.naver.com/znfgkro1)
