@@ -47,3 +47,7 @@ C# 추상 클래스
 
 ## 2018 02 04 
 [server](https://blog.naver.com/znfgkro1)
+
+[IPC](https://ko.wikipedia.org/wiki/프로세스_간_통신)
+
+[에이징 테스트](http://blog.naver.com/PostView.nhn?blogId=dydtjs75&logNo=80011310841)
