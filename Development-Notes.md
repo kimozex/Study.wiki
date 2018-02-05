@@ -51,3 +51,6 @@ C# 추상 클래스
 [IPC](https://ko.wikipedia.org/wiki/프로세스_간_통신)
 
 [에이징 테스트](http://blog.naver.com/PostView.nhn?blogId=dydtjs75&logNo=80011310841)
+
+## 2018 02 06
+[멀티플랙싱](http://egloos.zum.com/sweeper/v/2814944)
