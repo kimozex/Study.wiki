@@ -57,4 +57,4 @@ C# 추상 클래스
 
 [C#](https://hyundonghwang.github.io/2017/07/23/dotnet-csharp-wpf-스터디/)
 
-1085.00
+which
