@@ -60,3 +60,7 @@ C# 추상 클래스
 which
 
 [C#](http://hongjinhyeon.tistory.com/category/프로그래밍?page=4)
+
+[Python](http://blog.naver.com/PostList.nhn?blogId=dudwo567890&skinType=&skinId=&from=menu&userSelectMenu=true)
+
+[Python](https://blog.naver.com/pjt3591oo)
