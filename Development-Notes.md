@@ -64,3 +64,6 @@ which
 [Python](http://blog.naver.com/PostList.nhn?blogId=dudwo567890&skinType=&skinId=&from=menu&userSelectMenu=true)
 
 [Python](https://blog.naver.com/pjt3591oo)
+
+## 2018 02 20
+http://charlesk.tistory.com/68
