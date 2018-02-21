@@ -69,3 +69,6 @@ which
 http://charlesk.tistory.com/68
 
 https://github.com/keyakoto/techblog
+
+
+https://corikachu.github.io/articles/python/python-magic-method
