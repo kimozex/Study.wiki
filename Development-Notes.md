@@ -72,3 +72,5 @@ https://github.com/keyakoto/techblog
 
 
 https://corikachu.github.io/articles/python/python-magic-method
+
+http://www.mixedcode.com/Category/TopCategory?cidx=1
