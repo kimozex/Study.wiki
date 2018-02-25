@@ -52,6 +52,7 @@ C# 추상 클래스
 
 [에이징 테스트](http://blog.naver.com/PostView.nhn?blogId=dydtjs75&logNo=80011310841)
 
+
 ## 2018 02 06
 [멀티플랙싱](http://egloos.zum.com/sweeper/v/2814944)
 
@@ -74,3 +75,7 @@ https://github.com/keyakoto/techblog
 https://corikachu.github.io/articles/python/python-magic-method
 
 http://www.mixedcode.com/Category/TopCategory?cidx=1
+
+
+
+http://parkcheolu.tistory.com/9
